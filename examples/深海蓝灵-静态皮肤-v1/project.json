@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "skin": {
+    "name": "深海蓝灵",
+    "version": "1.0",
+    "author": "Codex 视觉设计",
+    "description": "蓝白水光主题的 Q 版人物静态输入法皮肤，人物与水花位于面板边缘，中央保留清晰候选区。",
+    "category": "卡通动漫",
+    "country": "中国",
+    "color": "蓝色",
+    "tags": [
+      "可爱",
+      "动漫",
+      "蓝白",
+      "水光"
+    ],
+    "rights_note": "人物与图标参考图由用户提供并明确授权用于本次制作；权利归属未由 Codex 独立核验，发布前应由用户确认。"
+  },
+  "release": {
+    "static_ssf": true,
+    "dynamic_ssf": false,
+    "mixed_ssf": false,
+    "dynamic_modes": [],
+    "submission_profile": "local-delivery-only"
+  },
+  "layout": {
+    "profile": "compact-mascot",
+    "h1": "transparent-slim-panel-with-edge-characters",
+    "h2": "compact-equal-height-rectangles",
+    "v2": "compact-44px-pinyin-plus-72px-candidate",
+    "status": "transparent-mascot-with-icon-anchors",
+    "text_margins_verified_in_editor": false
+  },
+  "paths": {
+    "source_originals": "source/originals",
+    "source_generated": "source/generated",
+    "static_assets": "editor/static",
+    "dynamic_sources": "animation/sources",
+    "dynamic_handoff": "animation/handoff",
+    "dynamic_merged_frames": "animation/merged-frames",
+    "packages": "package",
+    "submission_upload": "submission/upload",
+    "submission_masters": "submission/masters",
+    "qa": "qa"
+  },
+  "editor": {
+    "executable": "",
+    "template_ssf": "",
+    "font_ch": "Microsoft YaHei",
+    "font_en": "Arial",
+    "font_size": 16,
+    "colors_rgb": {
+      "pinyin": "#4B75C8",
+      "first_candidate": "#155DE5",
+      "candidate": "#314B78",
+      "composition_hint": "#6C86B8"
+    }
+  },
+  "source_assets": {
+    "bg_horizontal": "bg-horizontal-master.png",
+    "bg_vertical": "bg-vertical-master.png",
+    "bg_idle": "bg-idle-master.png",
+    "character_idle_open": "character-idle-open.png",
+    "character_idle_closed": "character-idle-closed.png",
+    "character_left_open": "character-left-open.png",
+    "character_left_closed": "character-left-closed.png",
+    "character_right_open": "character-right-open.png",
+    "character_right_closed": "character-right-closed.png",
+    "character_vertical_open": "character-vertical-open.png",
+    "character_vertical_closed": "character-vertical-closed.png"
+  },
+  "content_policy": {
+    "forbid_generated_text": true,
+    "forbid_urls_qr_watermarks": true,
+    "forbid_third_party_brands": true,
+    "forbid_strong_religious_elements": true
+  }
+}

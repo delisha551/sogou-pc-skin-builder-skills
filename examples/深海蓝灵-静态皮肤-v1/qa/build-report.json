@@ -1,0 +1,20 @@
+{
+  "output": "editor/static",
+  "layout_profile": "compact-mascot",
+  "assets": 21,
+  "icons": 27,
+  "failures": [],
+  "status_icons": 30,
+  "delivery_files": [
+    "小图标-A.png",
+    "小图标-中.png",
+    "小图标-皮肤.png",
+    "小图标-英.png",
+    "小图标-设置.png",
+    "横排分窗口.png",
+    "横排合窗口.png",
+    "状态栏.png",
+    "竖排分窗口.png",
+    "竖排合窗口.png"
+  ]
+}

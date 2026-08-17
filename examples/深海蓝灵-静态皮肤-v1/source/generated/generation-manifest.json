@@ -1,0 +1,38 @@
+{
+  "generator": "built-in image_gen",
+  "date": "2026-08-17",
+  "theme": "深海蓝灵",
+  "inputs": [
+    {
+      "path": "../originals/blue-girl.png",
+      "role": "人物身份、蓝白水元素、配色与绘制风格参考"
+    },
+    {
+      "path": "../originals/pifu-1.png",
+      "role": "皮肤按钮的透明轮廓母版，仅执行确定性换色"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "character-master-open.png",
+      "dimensions": "1254x1254",
+      "source_mode": "RGB with generated neutral checkerboard",
+      "production_action": "边缘连通中性背景剔除后置入1536x1536 RGBA母版",
+      "prompt": "Use case: stylized-concept. Asset type: transparent production character master for a Windows Sogou input-method skin. Create one polished full-body chibi water-spirit girl closely guided by the supplied reference image's overall identity, blue hair silhouette, blue-and-white fantasy outfit, crystalline water motif, and cute proportions. Recompose into a compact three-quarter standing pose with both hands readable and the body fitting a square canvas; open eyes and a calm friendly smile. Genuinely transparent background; no ground plane. Premium clean anime chibi illustration, crisp linework, soft cel shading, luminous blue highlights. Entire body visible with safety space. Cobalt blue, periwinkle, ice blue, white and tiny navy accents. Single character only; no UI panel, text, logo, watermark, QR code or religious elements.",
+      "acceptance": "accepted after deterministic alpha extraction; full body, hands, hair and water arc visible"
+    },
+    {
+      "path": "background-water-light-master.png",
+      "dimensions": "1672x941",
+      "source_mode": "RGB",
+      "production_action": "确定性裁切为横排、竖排和状态栏背景母版",
+      "prompt": "Use case: stylized-concept. Asset type: production background master for a Windows Sogou input-method skin. Clean pale-blue water-light background inspired by the supplied reference's cobalt, periwinkle, ice-blue and white palette. Background only. Frosted white-to-ice-blue gradient with subtle translucent water ribbons, bubbles, tiny diamond sparkles and faint glassy caustics at the outer edges. Keep the central 70 percent smooth and low contrast for readable candidates; decoration only at far edges; stretch-friendly center. No people, faces, hands, complete UI panel, text, button-like symbols, logo, watermark, URL, QR code or religious elements.",
+      "acceptance": "accepted; center is low contrast and edge decorations remain outside main text-safe zones"
+    }
+  ],
+  "deterministic_edits": [
+    "pifu-1.png preserves its original 30x30 alpha silhouette and is recolored from red to an ice-blue/cobalt vertical gradient",
+    "all H1/H2/V1/V2/status assets use fixed dimensions, rounded masks, stable character anchors and fixed stretch-safe zones",
+    "no pinyin, candidates, indices or functional text are baked into stretchable backgrounds"
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "skin": {
+    "name": "示例皮肤",
+    "version": "1.0",
+    "author": "",
+    "description": "",
+    "category": "卡通动漫",
+    "country": "中国",
+    "color": "红色",
+    "tags": ["可爱", "动漫"],
+    "rights_note": "Record original sources and permissions here."
+  },
+  "release": {
+    "static_ssf": true,
+    "dynamic_ssf": false,
+    "mixed_ssf": false,
+    "local_install_only": false,
+    "local_completeness_target": "static-install-ready",
+    "dynamic_modes": [],
+    "submission_profile": "sogou-pc-conservative"
+  },
+  "layout": {
+    "profile": "classic",
+    "h1": "full-panel",
+    "h2": "illustrated-candidate",
+    "v2": "illustrated-candidate",
+    "status": "strip",
+    "text_margins_verified_in_editor": false
+  },
+  "capabilities": {
+    "visual_reference_inspection": "unknown",
+    "image_generation_and_editing": "unknown",
+    "deterministic_rgba_composition": "unknown",
+    "skineditor_access": "unknown",
+    "sogou_runtime_access": "unknown",
+    "prompt_handoff": "local-delivery/图像生成提示词与参数.md",
+    "editor_handoff": "local-delivery/SkinEditor-位置与文字手调说明.md"
+  },
+  "paths": {
+    "source_originals": "source/originals",
+    "source_generated": "source/generated",
+    "static_assets": "editor/static",
+    "dynamic_sources": "animation/sources",
+    "dynamic_handoff": "animation/handoff",
+    "dynamic_merged_frames": "animation/merged-frames",
+    "packages": "package",
+    "submission_upload": "submission/upload",
+    "submission_masters": "submission/masters",
+    "local_delivery": "local-delivery",
+    "qa": "qa"
+  },
+  "editor": {
+    "executable": "",
+    "template_ssf": "",
+    "font_ch": "Microsoft YaHei",
+    "font_en": "Arial",
+    "font_size": 16,
+    "colors_rgb": {
+      "pinyin": "#A85B45",
+      "first_candidate": "#D94436",
+      "candidate": "#8A554B",
+      "composition_hint": "#B57B6F"
+    }
+  },
+  "source_assets": {
+    "bg_horizontal": "bg-horizontal-master.png",
+    "bg_vertical": "bg-vertical-master.png",
+    "bg_idle": "bg-idle-master.png",
+    "character_idle_open": "character-idle-open.png",
+    "character_idle_closed": "character-idle-closed.png",
+    "character_left_open": "character-left-open.png",
+    "character_left_closed": "character-left-closed.png",
+    "character_right_open": "character-right-open.png",
+    "character_right_closed": "character-right-closed.png",
+    "character_vertical_open": "character-vertical-open.png",
+    "character_vertical_closed": "character-vertical-closed.png"
+  },
+  "content_policy": {
+    "forbid_generated_text": true,
+    "forbid_urls_qr_watermarks": true,
+    "forbid_third_party_brands": true,
+    "forbid_strong_religious_elements": true
+  }
+}

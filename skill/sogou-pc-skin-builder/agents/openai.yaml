@@ -1,0 +1,7 @@
+interface:
+  display_name: "搜狗 PC 皮肤构建器"
+  short_description: "支持直接制图、提示词交接、SkinEditor配置与SSF验收"
+  default_prompt: "Use $sogou-pc-skin-builder to design and validate a Sogou PC skin, providing exact image prompts and SkinEditor steps when direct tools are unavailable."
+
+policy:
+  allow_implicit_invocation: true

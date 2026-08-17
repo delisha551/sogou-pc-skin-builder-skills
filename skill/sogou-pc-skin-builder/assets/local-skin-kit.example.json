@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "profile": "local-reference",
+  "scope": "local-skin-production",
+  "submission_assets_required": false,
+  "static_design_assets": {
+    "h1": {"size": [530, 148], "transparent_canvas": true, "left_character_anchor": [13, 31], "right_character_anchor": [387, 2], "panel_y": [54, 132]},
+    "h2_pinyin": {"size": [200, 30], "stretch_x": [70, 130]},
+    "h2_candidate": {"size": [200, 30], "stretch_x": [70, 130]},
+    "v1": {"size": [254, 377], "transparent_canvas": true},
+    "v2_pinyin": {"size": [200, 30], "stretch_x": [70, 130]},
+    "v2_candidate": {"size": [200, 120], "stretch_x": [70, 130], "stretch_y": [48, 72]},
+    "status_source": {"size": [302, 300], "transparent_canvas": true, "empty_control_bases": 3},
+    "simplified_icons": {"size": [30, 30], "names": ["zhong-1.png", "ying-1.png", "A-1.png", "pifu-1.png", "shezhi-1.png"]}
+  },
+  "dynamic_runtime_assets": {
+    "h1_gif": {"size": [600, 171], "frames": 15, "durations_ms": [200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200], "loop": 0},
+    "status_gif": {"size": [218, 200], "frames": 14, "durations_ms": [200, 200, 200, 400, 200, 200, 200, 200, 200, 200, 200, 200, 200, 200], "loop": 0}
+  },
+  "handoff": {
+    "image_prompt_handoff_required_when_generation_unavailable": true,
+    "image_prompt_handoff_template": "assets/image-generation-handoff.example.md",
+    "image_prompt_handoff_state": "generation-ready",
+    "position_and_text_adjustment_note_required": true,
+    "skineditor_handoff_template": "assets/skineditor-handoff.example.md",
+    "editor_instructions_do_not_prove_ssf_or_runtime_success": true,
+    "pure_static_ssf_required_for_static_claim": true,
+    "merged_rgba_frames_required_for_rebuildable_dynamic_claim": true
+  }
+}
